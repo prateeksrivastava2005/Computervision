@@ -1,46 +1,8 @@
-# Computer Vision Projects
+# computer-vision-projects
 
-## 📌 Description
-This repository contains a collection of Computer Vision projects implemented using Python and OpenCV. Each script demonstrates a different concept or technique used in image processing and computer vision.
-
----
-
-## 🚀 Projects Included
-
-- Background Subtraction
-- Barcode Scanner
-- Cartoonification of Image
-- Coin Counter
-- Glitch Art Generator
-- Document Aligner
-- Face Detection
-- Face Swapping
-- Feature Matching
-- Histogram Equalization
-- Hough Transform (Line Detection)
-- Image Grayscale Converter
-- Image Segmentation
-- Image Stitching
-- Live Greyscale Filter
-- Live Video Augmentation
-- Morphological Transformations
-- Motion Detection
-- Object Tracking
-- Pencil Sketch Conversion
-
----
-
-## 🛠️ Technologies Used
-
-- Python
-- OpenCV
-- NumPy
-
----
-
-## ⚙️ Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/prateeksrivastava2005/Computervision.git
-cd repo-name
+<p align="center">
+<a href="https://www.youtube.com/watch?v=jkevWUGOP4w">
+    <img width="100%" src="https://github.com/computervisioneng/computer-vision-projects/blob/main/thumbnail.jpg?raw=true" alt="Watch the video">
+  20 computer vision projects with Python and OpenCV
+</a>
+</p>
